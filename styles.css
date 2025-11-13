@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, Helvetica, sans-serif
+}
+
+.title {
+    font-weight: lighter;
+    font-size:60px
+}
+
+.main-img {
+    box-shadow: 0px 2px 5px lightgray;
+}
+
+.container { 
+    display:flex;
+    flex-direction: row;
+}
+
+.description-container { 
+    margin-left:50px
+}
+
+.paragraphs { 
+    font-size:25px;
+}
+
+
+
+#categories { 
+    color:#565959;
+}
